@@ -1,11 +1,11 @@
 module github.com/haunt98/license
 
-go 1.25.0
+go 1.26
 
 require (
 	github.com/make-go-great/color-go v0.7.0
 	github.com/make-go-great/ioe-go v0.6.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 )
 
 require (
